@@ -1,0 +1,126 @@
+.loader-screen{
+    position:fixed;
+    inset:0;
+    width:100vw;
+    height:100vh;
+
+    background:#070812;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:999999;
+}
+
+.loader-content{
+    text-align:center;
+}
+
+.loader-heart{
+
+    font-size:72px;
+
+    animation:pulse 1.8s infinite ease-in-out;
+}
+
+.loader-content h1{
+
+    margin-top:20px;
+
+    font-family:"Playfair Display",serif;
+
+    font-size:52px;
+
+    color:white;
+}
+
+.loader-content p{
+
+    margin-top:18px;
+
+    color:#b8b8b8;
+
+    font-size:18px;
+}
+
+.loader-bar{
+
+    margin-top:35px;
+
+    width:300px;
+
+    height:8px;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.08);
+}
+
+.loader-progress{
+
+    width:0%;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        #ff4fa8,
+        #ff82c6,
+        #ff4fa8
+    );
+
+    animation:loading 2.4s linear forwards;
+}
+
+@keyframes loading{
+
+0%{
+width:0%;
+}
+
+100%{
+width:100%;
+}
+
+}
+
+@keyframes pulse{
+
+0%,100%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.18);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.loader-content h1{
+
+font-size:42px;
+
+}
+
+.loader-heart{
+
+font-size:60px;
+
+}
+
+.loader-bar{
+
+width:240px;
+
+}
+
+}
